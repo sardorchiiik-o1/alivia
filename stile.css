@@ -1,0 +1,272 @@
+* {
+    padding: 0;
+    margin: 0;
+    list-style: none;
+    text-decoration: none;
+    box-sizing: border-box;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
+
+
+.container {
+    max-width: 100%;
+    width: 85%;
+    margin: 0 auto;
+}
+
+
+.header-nav {
+    padding-top: 20px;
+    padding-bottom: 20px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.girl {
+    background-image: url('./BG.png');
+    background-repeat: no-repeat;
+    background-size: contain;
+}
+
+.heade-list {
+    display: flex;
+    align-items: center;
+    gap: 72px;
+}
+
+.main-img {
+    width: 1520px;
+    margin: 0 auto;
+}
+
+.headline {
+    padding: 175px 0 336px 0;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    width: 440px;
+}
+
+.headline-h1 {
+    font-size: 60px;
+    color: #01996D;
+}
+
+.headline-text {
+    font-size: 20px;
+    color: #484848;
+}
+
+.headline-btn {
+    width: 227px;
+    padding: 17px;
+    background-color: #01996D;
+    color: white;
+    border: none;
+}
+
+.steps {
+    max-width: 100%;
+    width: 85%;
+    margin: 0 auto;
+}
+
+.steps-header {
+    width: 100%;
+    display: flex;
+    padding: 50px;
+}
+
+.sh-left {
+    width: 50%;
+}
+
+.sh-h1 {
+    font-size: 60px;
+    color: #01996D;
+}
+
+.sh-right {
+    width: 50%;
+}
+
+.sh-p {
+    font-size: 15px;
+    color: #484848;
+    position: relative;
+    top: 40px;
+}
+
+.steps-card {
+    margin-bottom: 100px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+}
+
+
+.stcard-top{
+    margin-top: 200px;
+}
+.st-card1 {
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+    justify-content: center;
+    width: 380px;
+    background-color: white;
+    border-radius: 15px;
+}
+
+.card-h1 {
+    font-size: 157px;
+    color: #01996D33;
+}
+
+.card-p {
+    font-size: 20px;
+    color: #424242;
+}
+
+.card-h2 {
+    font-size: 30px;
+    bottom: 110px;
+}
+
+.card-img {
+    width: 383px;
+    height: 500px;
+    border-radius: 15px;
+}
+
+.card-img2 {
+    width: 383px;
+    height: 500px;
+    border-radius: 15px;
+}
+
+.card-img3 {
+    width: 383px;
+    height: 500px;
+    border-radius: 15px;
+}
+
+.success {
+    width: 100%;
+    background-color: #245852;
+    display: flex;
+
+}
+
+.story {
+    padding: 80px 0;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    width: 440px;
+    padding: 50px;
+}
+
+.story-h1 {
+    font-size: 60px;
+    color: white;
+}
+
+.story-text {
+    font-size: 20px;
+    color: white;
+}
+
+.story-btn {
+    width: 227px;
+    padding: 17px;
+    background-color: #01996D;
+    color: white;
+    border: none;
+}
+
+.product-left {}
+
+.med-vid {
+    width: 800px;
+    padding: 90px;
+}
+
+.product {
+    margin-top: 120px;
+    width: 1300px;
+    display: flex;
+    justify-content: space-around;
+
+}
+
+.pro-img {
+    position: relative;
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    justify-content: center;
+    width: 438px;
+    border-radius: 18px;
+    background-color: #01996D33;
+}
+
+.female2 {
+
+    width: 279px;
+}
+
+.sm-card {
+    position: absolute;
+    width: 250px;
+    right: 240px;
+    top: 200px;
+    z-index: -1;
+}
+
+.stress {
+    padding: 80px 0;
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+    width: 440px;
+}
+
+.stress-h1 {
+    font-size: 60px;
+    color: #01996D;
+}
+
+.stress-text {
+    font-size: 20px;
+    color: #484848;
+}
+
+.stress-btn {
+    width: 227px;
+    padding: 17px;
+    background-color: #01996D;
+    color: white;
+    border: none;
+}
+
+.footer {
+    background-color: #245852;
+}
+
+.footer-nav {
+    width: 100%;
+    background-color: #245852;
+}
+
+.alivio-img {
+    padding: 47px 0;
+}
+
+.f-link {
+    color: white;
+    display: flex;
+    padding: 15px;
+}
